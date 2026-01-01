@@ -1,0 +1,15 @@
+ls
+pwd
+cd
+mkdir
+rm -rf dir_name
+touch file_name
+vim file_name
+nano file_name
+touch file{1..10}
+chmod +x file_name
+ls -a
+sudo 
+sudo apt install tool_name
+sudo apt install tool_name -y
+
